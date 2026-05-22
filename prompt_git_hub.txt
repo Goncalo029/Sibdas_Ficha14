@@ -1,0 +1,7 @@
+cd "C:\Users\gonca\OneDrive\Desktop\SIBDAS\Ficha 0x"
+git init
+git add .
+git commit -m "Submissão da Ficha 08: Exercício concluído"
+git branch -M main
+git remote add origin https://github.com/Goncalo029/Sibdas_Ficha08.git
+git push -u origin main
